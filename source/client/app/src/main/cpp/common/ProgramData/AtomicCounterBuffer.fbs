@@ -1,0 +1,19 @@
+table AtomicCounterBuffer {
+  index:int;
+  buffer_binding:int;
+  buffer_data_size:int;
+  num_active_variables:int;
+  active_variables:[int];
+  ref_by_vertex_shader:int;
+  ref_by_frag_shader:int;
+  ref_by_compute_shader:int;
+  ref_by_tess_control_shader:int;
+  ref_by_tess_eval_shader:int;
+  ref_by_geometry_shader:int;
+}
+
+table AtomicCounterBuffers {
+  buffers:[AtomicCounterBuffer];
+}
+
+root_type AtomicCounterBuffers;

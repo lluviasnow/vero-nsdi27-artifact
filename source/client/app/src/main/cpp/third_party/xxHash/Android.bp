@@ -1,0 +1,19 @@
+cc_library {
+    name: "libxxhash",
+    srcs: [
+        "xxhash.c",
+    ],
+    arch: {
+        x86_64: {
+            srcs: ["xxh_x86dispatch.c"],
+            cflags: ["-DXXHSUM_DISPATCH=1"]
+        },
+    },
+    cflags: [
+        "-Wall", 
+        "-O3",
+    ],
+    local_include_dirs: ["./"],
+    export_include_dirs: ["./"],
+    vendor_available: true,
+}

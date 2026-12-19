@@ -1,0 +1,32 @@
+{
+  "note": "Workload package identities, launchers and APK checksums. Obtain commercial applications and assets from their publishers.",
+  "workloads": [
+    {
+      "slug": "open-golf-network",
+      "apk_filename": "open-golf-network.apk",
+      "apk_size_bytes": 76797506,
+      "apk_sha256": "95754bbf37ce76967bcbfc1da9c4ced454be667970bd29320085b49c5293e474",
+      "package": "me.mgerdes.open_golf",
+      "launcher": "android.app.NativeActivity",
+      "distribution": "Public workload release"
+    },
+    {
+      "slug": "subway-surfers-arm",
+      "apk_filename": "subway-surfers-arm.apk",
+      "apk_size_bytes": 222248428,
+      "apk_sha256": "edd24e1ab4e2ee3c2088aa81ad0dcc1d54132d8ba893ced93c960144d119758b",
+      "package": "com.kiloo.subwaysurf",
+      "launcher": "com.sybogames.chili.multidex.ChiliMultidexSupportActivity",
+      "distribution": "Obtain the APK and assets from the publisher"
+    },
+    {
+      "slug": "fast-racing-3d",
+      "apk_filename": "fast-racing-3d.apk",
+      "apk_size_bytes": 22696825,
+      "apk_sha256": "64366f3b15077c44578921b2d402b98886dc7490c09af67942482a85d8a5cfbe",
+      "package": "com.julian.fastracing",
+      "launcher": "com.julian.fastracing.MainActivity",
+      "distribution": "Obtain the APK and assets from the publisher"
+    }
+  ]
+}

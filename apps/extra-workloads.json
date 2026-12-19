@@ -1,0 +1,35 @@
+{
+  "note": "Workload package identities, launchers and APK checksums. Obtain commercial applications and assets from their publishers.",
+  "workloads": [
+    {
+      "slug": "prism-cad",
+      "description": "Interactive CAD model with rotation, zoom, static pose and automatic motion",
+      "apk_filename": "prismcad-demo.apk",
+      "distribution": "Git repository",
+      "package": "com.example.prismcad",
+      "launcher": ".MainActivity",
+      "apk_size_bytes": 34924650,
+      "apk_sha256": "1f536c24eb3d2e93e2fce59c90fe9b1da944ff6c31f1e251d3ddb695a8887d6d"
+    },
+    {
+      "slug": "prism-holo",
+      "description": "Point-cloud rendering workload",
+      "apk_filename": "prismholo-demo.apk",
+      "distribution": "Public workload release",
+      "package": "com.example.prismholo",
+      "launcher": ".MainActivity",
+      "apk_size_bytes": 227130262,
+      "apk_sha256": "47cd19dbfc23ea6eec57e5fd0c87a73e551143d4a483f0d4874cc3669b4a0a46"
+    },
+    {
+      "slug": "gfxbench-5-1-5-corporate",
+      "description": "GFXBench 5.1.5 corporate application",
+      "apk_filename": "gfxbench-5.1.5-corporate.apk",
+      "distribution": "Obtain the APK and assets from the publisher",
+      "package": "net.kishonti.gfxbench.v50105.corporate",
+      "launcher": "net.kishonti.app.MainActivity",
+      "apk_size_bytes": 1334393566,
+      "apk_sha256": "1f2270665ee4ac5aaf1cb62e114a8e541eac7bc7ff2e00ab1cd9f5a2a19619be"
+    }
+  ]
+}

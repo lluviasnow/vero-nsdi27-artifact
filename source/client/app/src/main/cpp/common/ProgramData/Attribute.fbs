@@ -1,0 +1,20 @@
+table Attribute {
+  index:int;
+  size:int;
+  type:int;
+  location:int;
+  is_per_patch:int;
+  ref_by_vertex_shader:int;
+  ref_by_frag_shader:int;
+  ref_by_compute_shader:int;
+  ref_by_tess_control_shader:int;
+  ref_by_tess_eval_shader:int;
+  ref_by_geometry_shader:int;
+  name:string;
+}
+
+table Attributes {
+  attrs:[Attribute];
+}
+
+root_type Attributes;

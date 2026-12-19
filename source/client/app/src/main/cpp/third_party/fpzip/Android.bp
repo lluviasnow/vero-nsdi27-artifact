@@ -1,0 +1,14 @@
+cc_library {
+    name: "fpzip",
+    srcs: ["src/*.cpp"],
+    cflags: [
+        "-Wall", 
+        "-Werror",
+        "-DFPZIP_BLOCK_SIZE=4096",
+        "-DFPZIP_FP=FPZIP_FP_FAST",
+        "-fexceptions",
+    ],
+    local_include_dirs: ["src", "include"],
+    export_include_dirs: ["include"],
+    vendor_available: true,
+}

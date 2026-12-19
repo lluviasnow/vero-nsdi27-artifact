@@ -1,0 +1,173 @@
+{
+  "note": "Application package identities, launchers and APK checksums.",
+  "apps": [
+    {
+      "slug": "temple-run-arm64",
+      "description": "Newer ARM Temple Run build",
+      "package": "com.imangi.templerun",
+      "version_name": "1.27.0",
+      "version_code": "82",
+      "launcher": "com.imangi.unityactivity.ImangiUnityActivity",
+      "native_code": "'arm64-v8a' 'armeabi-v7a'",
+      "apk_filename": "temple-run-arm64.apk",
+      "apk_size_bytes": 90355574,
+      "apk_sha256": "a70f54cea655a37ac714e770595d20edb947043e545a28bbab296f4b037c20bb"
+    },
+    {
+      "slug": "subway-surfers-arm",
+      "description": "Newer ARM Subway Surfers build",
+      "package": "com.kiloo.subwaysurf",
+      "version_name": "3.52.0",
+      "version_code": "84862",
+      "launcher": "com.sybogames.chili.multidex.ChiliMultidexSupportActivity",
+      "native_code": "'arm64-v8a' 'armeabi-v7a'",
+      "apk_filename": "subway-surfers-arm.apk",
+      "apk_size_bytes": 222248428,
+      "apk_sha256": "edd24e1ab4e2ee3c2088aa81ad0dcc1d54132d8ba893ced93c960144d119758b"
+    },
+    {
+      "slug": "extreme-car-driving-arm",
+      "description": "ARM racing build",
+      "package": "com.aim.racing",
+      "version_name": "6.50.6",
+      "version_code": "73206",
+      "launcher": "com.unity3d.player.UnityPlayerActivity",
+      "native_code": "'arm64-v8a' 'armeabi-v7a'",
+      "apk_filename": "extreme-car-driving-arm.apk",
+      "apk_size_bytes": 177980668,
+      "apk_sha256": "e7ef4234ff3ea069724583ae9ffc15b8c439291070827804ea651fdc9121f2df"
+    },
+    {
+      "slug": "traffic-rider-arm",
+      "description": "ARM motorcycle-racing build",
+      "package": "com.skgames.trafficrider",
+      "version_name": "1.61",
+      "version_code": "510",
+      "launcher": "com.prime31.UnityPlayerNativeActivity",
+      "native_code": "'armeabi-v7a'",
+      "apk_filename": "traffic-rider-arm.apk",
+      "apk_size_bytes": 83769334,
+      "apk_sha256": "19d1fabad79e11d819d5f88d7a30a8d2dafba332081a48c48ed9567c65c04b2b"
+    },
+    {
+      "slug": "720yun-panorama",
+      "description": "Panoramic/VR content viewer",
+      "package": "com.seven.two.zero.yun",
+      "version_name": "3.8.9.1",
+      "version_code": "394",
+      "launcher": "com.seven.two.zero.yun.page.main.MainActivity",
+      "native_code": "'arm64-v8a'",
+      "apk_filename": "720yun-panorama.apk",
+      "apk_size_bytes": 114731551,
+      "apk_sha256": "f26cdb8e65c7e58c7ab041be661b0e4cbb32a6a652159824321b8e7b2dd1bff6"
+    },
+    {
+      "slug": "anatomy-learning-3d",
+      "description": "Interactive 3D anatomy",
+      "package": "com.AnatomyLearning.Anatomy3DViewer3",
+      "version_name": "2.1.381",
+      "version_code": "381",
+      "launcher": "com.unity3d.player.UnityPlayerActivity",
+      "native_code": "'arm64-v8a' 'armeabi-v7a' 'x86' 'x86_64'",
+      "apk_filename": "anatomy-learning-3d.apk",
+      "apk_size_bytes": 173556341,
+      "apk_sha256": "3595452c005ce9c968d5b4d2cbbccc41ceff8caedc93ae87ed57a28dc0755f48"
+    },
+    {
+      "slug": "complete-anatomy",
+      "description": "Interactive 3D anatomy",
+      "package": "com.a3d4medical.completeanatomy",
+      "version_name": "8.7.0",
+      "version_code": "15282",
+      "launcher": "com.a3d4medical.completeanatomy.MainActivityGoogle",
+      "native_code": "'arm64-v8a' 'armeabi-v7a' 'x86' 'x86_64'",
+      "apk_filename": "complete-anatomy.apk",
+      "apk_size_bytes": 171611211,
+      "apk_sha256": "0837d65f35650b4103e3ff534ef1fd0d880220a9ca8197cf13c89cd59aece750"
+    },
+    {
+      "slug": "flat-pack",
+      "description": "3D/AR style puzzle game",
+      "package": "com.nitrome.flatpack_android",
+      "version_name": "1.0.4",
+      "version_code": "13",
+      "launcher": "com.unity3d.player.UnityPlayerActivity",
+      "native_code": "'armeabi-v7a' 'x86'",
+      "apk_filename": "flat-pack.apk",
+      "apk_size_bytes": 46546205,
+      "apk_sha256": "82894b4728fa67a8b8e1e363491792e6e2e704f104d444aaf5d2b3663a9cce01"
+    },
+    {
+      "slug": "jurassic-world-alive",
+      "description": "AR game; may need online account",
+      "package": "com.ludia.jw2",
+      "version_name": "1.5.23",
+      "version_code": "21047",
+      "launcher": "com.ludia.ludianet.GameActivity",
+      "native_code": "'armeabi-v7a' 'x86'",
+      "apk_filename": "jurassic-world-alive.apk",
+      "apk_size_bytes": 78868081,
+      "apk_sha256": "08df5bdd4aaed3ae74c934e246795a350a77e88ec2704f32757b12e5d5452908"
+    },
+    {
+      "slug": "monster-hunter-now",
+      "description": "Location AR game; may need services",
+      "package": "com.nianticlabs.monsterhunter",
+      "version_name": "106.0",
+      "version_code": "1757310203",
+      "launcher": "com.nianticproject.magellan.MagellanUnityPlayerActivity",
+      "native_code": null,
+      "apk_filename": "monster-hunter-now.apk",
+      "apk_size_bytes": 36326826,
+      "apk_sha256": "a8050d656f3f60a0a8c786dee2b4d64567ec66a0deb002b401051d4f554924cd"
+    },
+    {
+      "slug": "pikmin-bloom",
+      "description": "Location AR game; may need services",
+      "package": "com.nianticlabs.pikmin",
+      "version_name": "118.0",
+      "version_code": "1745296003",
+      "launcher": "com.nianticproject.ichigo.IchigoUnityPlayerActivity",
+      "native_code": null,
+      "apk_filename": "pikmin-bloom.apk",
+      "apk_size_bytes": 78125369,
+      "apk_sha256": "741b37c324413c892e4211b3394048e73cc158c0adde0029894c4fb83e310a01"
+    },
+    {
+      "slug": "tamagotchi",
+      "description": "3D virtual-pet game",
+      "package": "eu.bandainamcoent.mytamagotchiforever",
+      "version_name": "3.10.4.3140",
+      "version_code": "3140",
+      "launcher": "com.prime31.UnityPlayerNativeActivity",
+      "native_code": "'armeabi-v7a' 'x86'",
+      "apk_filename": "tamagotchi.apk",
+      "apk_size_bytes": 102662079,
+      "apk_sha256": "ce855f3de1682a19523b752a04c9ba19f062f2e0e22278eca77b5cddc3168df1"
+    },
+    {
+      "slug": "the-birdcage",
+      "description": "Interactive 3D puzzle game",
+      "package": "com.mobigrow.thebirdcage",
+      "version_name": "1.0.5257",
+      "version_code": "5257",
+      "launcher": "com.unity3d.player.UnityPlayerActivity",
+      "native_code": "'armeabi-v7a' 'x86'",
+      "apk_filename": "the-birdcage.apk",
+      "apk_size_bytes": 97777142,
+      "apk_sha256": "4b05e3b79c8989d5f346f9d5188fde2d326f6415fb310a3747a9213cc0b994d5"
+    },
+    {
+      "slug": "vr-panorama-player",
+      "description": "VR panorama viewer",
+      "package": "com.vrplayer.vrvideo.virtualreality.panorama.vr360",
+      "version_name": "1.2",
+      "version_code": "2",
+      "launcher": "com.vrplayer.vrvideo.virtualreality.panorama.vr360.SplashActivity",
+      "native_code": null,
+      "apk_filename": "vr-panorama-player.apk",
+      "apk_size_bytes": 11925126,
+      "apk_sha256": "5413f65f4780262cae1f1c590427ca0caef61c5845aaeac3c4b9c388ea18ca04"
+    }
+  ]
+}

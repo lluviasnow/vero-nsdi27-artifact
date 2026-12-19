@@ -1,0 +1,7 @@
+{
+  "tag": "yoda117/cloudroid-11-hdn:latest",
+  "archive_size_bytes": 2738575872,
+  "archive_sha256": "c493e2bdd9e1e5a88a3ab5ff4fe7441219c2a28a4385effdf2c795f7afc7ce03",
+  "loaded_image_id": "sha256:413e857dea7f3eb23f66a928fa5a374b6b85bffaa65871a98f169f8314a28759",
+  "distribution": "external archive; not tracked by Git"
+}

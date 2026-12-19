@@ -1,0 +1,23 @@
+{
+  "archive_name": "cloudroid.tar",
+  "archive_size_bytes": 2738575872,
+  "archive_sha256": "c493e2bdd9e1e5a88a3ab5ff4fe7441219c2a28a4385effdf2c795f7afc7ce03",
+  "part_size_bytes": 1000000000,
+  "parts": [
+    {
+      "name": "cloudroid.tar.part001",
+      "size_bytes": 1000000000,
+      "sha256": "5343b99d1a90f26f9848559d1e97c97bb0e596668b198cac3f39b7574de66411"
+    },
+    {
+      "name": "cloudroid.tar.part002",
+      "size_bytes": 1000000000,
+      "sha256": "713f5a177d979940d18a5eff3dae603606f331233ba30d056d36b3a6ac5c4379"
+    },
+    {
+      "name": "cloudroid.tar.part003",
+      "size_bytes": 738575872,
+      "sha256": "525d81134a8d5f491ab5a025bff8feda0c86294a72bc59afc1bef8fc2da6675e"
+    }
+  ]
+}

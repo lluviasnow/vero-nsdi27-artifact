@@ -1,0 +1,2 @@
+# Add one identifier from `adb devices` per line.
+# Example emulator identifier: emulator-5554

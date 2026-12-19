@@ -1,0 +1,14 @@
+table TransformFeedbackVarying {
+  index:int;
+  size:int;
+  type:int;
+  offset:int;
+  location:int;
+  name:string;
+}
+
+table TransformFeedbackVaryings {
+  varyings:[TransformFeedbackVarying];
+}
+
+root_type TransformFeedbackVaryings;

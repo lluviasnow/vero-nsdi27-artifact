@@ -1,0 +1,17 @@
+{
+  "client_apk": {
+    "path": "client/vero-client-debug.apk",
+    "sha256": "c741bf7f3f1bc8957dda1639812509ed1da88423c50f8df2e11cb43cc8944394",
+    "build": "Gradle 8.13; JDK 17; NDK 25.1.8937393; CMake 3.22.1; assembleDebug; portable source paths"
+  },
+  "cad_demo_apk": {
+    "path": "apps/prismcad-demo.apk",
+    "sha256": "1f536c24eb3d2e93e2fce59c90fe9b1da944ff6c31f1e251d3ddb695a8887d6d",
+    "build": "PrismCAD binary build with drag rotation/zoom, static pose and elapsed-time rotation; Gradle 8.13/JDK 17; 2026-12-19"
+  },
+  "android_video_apk": {
+    "path": "client/vero-video-debug.apk",
+    "sha256": "c4619c61235d3f1507a46164830685b156d80d2ec9fc90a4fdd92cde8221e572",
+    "build": "source/android-video; Gradle 8.13/JDK 17; assembleScrcpyDebug; H.264 video, 120 FPS request, 90/45/18 Mbps options"
+  }
+}

@@ -1,0 +1,21 @@
+table ProgramOutput {
+  index:int;
+  size:int;
+  type:int;
+  is_per_patch:int;
+  ref_by_vertex_shader:int;
+  ref_by_frag_shader:int;
+  ref_by_compute_shader:int;
+  ref_by_tess_control_shader:int;
+  ref_by_tess_eval_shader:int;
+  ref_by_geometry_shader:int;
+  location:int;
+  location_index:int;
+  name:string;
+}
+
+table ProgramOutputs {
+  outputs:[ProgramOutput];
+}
+
+root_type ProgramOutputs;

@@ -1,0 +1,18 @@
+cc_library {
+    name: "libzstd",
+    target: {
+        windows: {
+            enabled: true,
+        },
+    },
+    srcs: ["lib/*/*.c"],
+    arch: {
+        x86_64: {
+            cflags: ["-DZSTD_DISABLE_ASM"],
+        },
+    },
+    cflags: ["-Wall", "-Werror", "-O3"],
+    local_include_dirs: ["lib/common"],
+    export_include_dirs: ["lib"],
+    vendor_available: true,
+}
